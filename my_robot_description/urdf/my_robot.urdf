@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<robot name="my_robot">
+
+<!-- ========== colours ========== -->
+<material name="grey">
+  <color rgba="0.6 0.6 0.6 1"/>
+</material>
+<material name="black">
+  <color rgba="0.1 0.1 0.1 1"/>
+</material>
+<material name="white">
+  <color rgba="1.0 1.0 1.0 1"/>
+</material>
+<material name="blue">
+  <color rgba="0.2 0.4 0.9 1"/>
+</material>
+<material name="orange">
+  <color rgba="1.0 0.5 0.0 1"/>
+</material>
+
+<!-- ========== body ========== -->
+<link name="base_link">
+  <visual>
+    <geometry>
+      <box size="0.4 0.3 0.1"/>
+    </geometry>
+    <material name="grey"/>
+  </visual>
+</link>
+
+<!-- ========== left wheel ========== -->
+<link name="left_wheel_link">
+  <visual>
+    <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+    <geometry>
+      <cylinder radius="0.1" length="0.05"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <visual>                                      <!-- white stripes so that we can see it spinning -->
+    <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+    <geometry>
+      <box size="0.18 0.055 0.02"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+</link>
+
+<joint name="left_wheel_joint" type="continuous">
+  <parent link="base_link"/>
+  <child link="left_wheel_link"/>
+  <origin xyz="-0.1 0.175 -0.05" rpy="0 0 0"/>
+  <axis xyz="0 1 0"/>                            <!-- spins around the y-axis -->
+</joint>
+
+  <!-- ========== right wheel ========== -->
+<link name="right_wheel_link">
+  <visual>
+    <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+    <geometry>
+      <cylinder radius="0.1" length="0.05"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <visual>                                      <!-- white stripes so that we can see it spinning -->
+    <origin xyz="0 0 0" rpy="1.5708 0 0"/>
+    <geometry>
+      <box size="0.18 0.055 0.02"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+</link>
+
+<joint name="right_wheel_joint" type="continuous">
+  <parent link="base_link"/>
+  <child link="right_wheel_link"/>
+  <origin xyz="-0.1 -0.175 -0.05" rpy="0 0 0"/>
+  <axis xyz="0 1 0"/>                          <!-- spins around the y-axis -->
+</joint>
+
+<!-- ========== caster ball ========== -->
+<link name="caster_link">
+  <visual>
+    <geometry>
+      <sphere radius="0.05"/>
+    </geometry>
+    <material name="grey"/>
+  </visual>
+</link>
+<joint name="caster_joint" type="fixed">
+  <parent link="base_link"/>
+  <child link="caster_link"/>
+  <origin xyz="0.15 0 -0.1" rpy="0 0 0"/>
+</joint>
+
+<!-- ========== lidar ========== -->
+<link name="lidar_link">
+  <visual>
+    <geometry>
+      <cylinder radius="0.05" length="0.04"/>
+    </geometry>
+    <material name="blue"/>
+  </visual>
+</link>
+<joint name="lidar_joint" type="fixed">
+  <parent link="base_link"/>
+  <child link="lidar_link"/>
+  <origin xyz="0 0 0.07" rpy="0 0 0"/>
+</joint>
+
+<!-- ========== camera ========== -->
+<link name="camera_link">
+  <visual>
+    <geometry>
+      <box size="0.03 0.08 0.03"/>
+    </geometry>
+    <material name="orange"/>
+  </visual>
+</link>
+<joint name="camera_joint" type="revolute">
+  <parent link="base_link"/>
+  <child link="camera_link"/>
+  <origin xyz="0.215 0 0" rpy="0 0 0"/>
+  <axis xyz="0 0 1"/>
+  <limit lower="-1.57" upper="1.57" effort="100" velocity="1.0"/>
+</joint>
+
+</robot>
