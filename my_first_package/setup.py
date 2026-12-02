@@ -33,7 +33,9 @@ setup(
             'pose_watcher = my_first_package.pose_watcher:main',
             'wall_bouncer = my_first_package.wall_bouncer:main',
             'rotate_client = my_first_package.rotate_client:main',
-            'smooth_rotator = my_first_package.smooth_rotator:main'
+            'smooth_rotator = my_first_package.smooth_rotator:main',
+            'turtle_tf_broadcaster = my_first_package.turtle_tf_broadcaster:main',
+            'turtle_follower = my_first_package.turtle_follower:main'
         ],
     },
 )
