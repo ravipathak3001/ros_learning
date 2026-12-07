@@ -1,0 +1,15 @@
+running develop
+running egg_info
+writing my_robot_description.egg-info/PKG-INFO
+writing dependency_links to my_robot_description.egg-info/dependency_links.txt
+writing requirements to my_robot_description.egg-info/requires.txt
+writing top-level names to my_robot_description.egg-info/top_level.txt
+reading manifest file 'my_robot_description.egg-info/SOURCES.txt'
+writing manifest file 'my_robot_description.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/sun-tzu/Documents/ros_learning/install/my_robot_description/lib/python3.12/site-packages/my-robot-description.egg-link (link to .)
+
+Installed /home/sun-tzu/Documents/ros_learning/build/my_robot_description
+running symlink_data
+symbolically linking /home/sun-tzu/Documents/ros_learning/build/my_robot_description/urdf/my_robot.urdf.xacro -> /home/sun-tzu/Documents/ros_learning/install/my_robot_description/share/my_robot_description/urdf
+symbolically linking /home/sun-tzu/Documents/ros_learning/build/my_robot_description/urdf/inertial_macros.xacro -> /home/sun-tzu/Documents/ros_learning/install/my_robot_description/share/my_robot_description/urdf
