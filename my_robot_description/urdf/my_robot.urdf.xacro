@@ -170,4 +170,5 @@
         <axis xyz="0 0 1" />
         <limit lower="${-pi/2}" upper="${pi/2}" effort="1.0" velocity="1.0" />
     </joint>
+    <xacro:include filename="gazebo.xacro"/>
 </robot>

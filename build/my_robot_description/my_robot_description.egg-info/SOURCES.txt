@@ -2,6 +2,7 @@ package.xml
 setup.cfg
 setup.py
 launch/display.launch.py
+launch/gazebo.launch.py
 my_robot_description/__init__.py
 my_robot_description.egg-info/PKG-INFO
 my_robot_description.egg-info/SOURCES.txt
@@ -11,6 +12,8 @@ my_robot_description.egg-info/top_level.txt
 my_robot_description.egg-info/zip-safe
 resource/my_robot_description
 rviz/display.rviz
+urdf/gazebo.xacro
 urdf/inertial_macros.xacro
 urdf/my_robot.urdf
 urdf/my_robot.urdf.xacro
+urdf/my_robot_four_wheel.urdf.xacro
